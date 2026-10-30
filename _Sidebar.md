@@ -1,0 +1,1 @@
+![Zebrafish Sustainability Network Logo](https://somepublicdomain.com/path/to/my/image.png)\n\n%s
