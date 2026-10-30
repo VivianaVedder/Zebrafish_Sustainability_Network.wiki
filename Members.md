@@ -10,13 +10,13 @@ Erez Raz
 Eirini Trompouki (ZDMS Rep)  
 Viviana Vedder  
 
-# Previous Members:
+## Previous Members:
 Michael C  
 Sunandan Dhar  
 Judith Eisen  
 Corinne Houart
 
-# Previous Chairs:
+## Previous Chairs:
 Maximilian Breuer  
 Viviana Vedder  
 Corinne Houart  
