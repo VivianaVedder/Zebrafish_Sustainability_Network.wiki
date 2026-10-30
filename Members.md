@@ -11,7 +11,7 @@ Eirini Trompouki (ZDMS Rep)
 Viviana Vedder  
 
 # Previous Members:
-Michael C
+Michael C  
 Sunandan Dhar  
 Judith Eisen  
 Corinne Houart
