@@ -1,5 +1,5 @@
 # Current Chairs:
-Nathalie Jurisch-Yaksi (EZS Rep)
+Nathalie Jurisch-Yaksi (EZS Rep)  
 Manjari Trivedi
 
 # Current Members:
